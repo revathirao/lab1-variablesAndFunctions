@@ -1,0 +1,50 @@
+// Task 1: Flexible String Manipulation with Functions
+// Create a function called formatFullName that takes two parameters 
+// : firstName and lastName. The function should 
+// return the full name in the format lastName, firstName.
+function formatFullName(firstName,lastName){
+    return lastName + " " + firstName
+}
+  let fullName = formatFullName("Revathi","Rao")
+  console.log(fullName)
+
+// Format the firstName and lastName so that the first letter of each 
+// is always capatilized.
+
+//  function capitalFirstLastName(fName, lName){
+
+//  let fNamefirstLetterCapital = fName.charAt(0).toUpperCase()+ fName.slice(1)
+//   let lNamefirstLetterCapital = lName.charAt(0).toUpperCase()+ lName.slice(1)
+//   return fNamefirstLetterCapital + " " + lNamefirstLetterCapital
+//  }
+
+//  let firstLetterCapital = capitalFirstLastName("revathi","rao")
+//  console.log(firstLetterCapital)
+
+//  Add a condition that checks if either  the first or last
+//   name is missing. If so, return a string saying “Invalid name input.”
+// function missingFirstOrLastName(fName, lName) {
+//   if (fName.trim() === "" || lName.trim() === "") {
+//     return "Invalid name input.";
+//   } else {
+//     return fName + " " + lName;
+//   }
+// }
+
+// console.log(missingFirstOrLastName("", "rao"));    
+// console.log(missingFirstOrLastName("revathi", "")); 
+// console.log(missingFirstOrLastName("revathi", "rao")); 
+
+// Task 2: Mathematical Operations with Multiple Parameters
+// Write a function called calculateTotalCost that takes three parameters: price, quantity, and taxRate.
+// The function should calculate the total cost of items, including tax. Use the formula: totalCost = (price * quantity) * (1 + taxRate).
+// Ensure that price, quantity, and taxRate are all valid numbers. If any are invalid, return a string: “Invalid input.”
+
+// function calculateTotalCost( price, quantity, taxRate){
+//  totalCost = (price * quantity) * (1 + taxRate)
+
+//  if(!isNaN(price==number)&& !isNaN(quantity==number) && !isNaN(taxRate==number)){
+//   console.log("Valid number")}
+//  }
+//  else
+// }
