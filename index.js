@@ -2,27 +2,29 @@
 // Create a function called formatFullName that takes two parameters 
 // : firstName and lastName. The function should 
 // return the full name in the format lastName, firstName.
-function formatFullName(firstName,lastName){
-    return lastName + " " + firstName
-}
-  let fullName = formatFullName("Revathi","Rao")
-  console.log(fullName)
+
+// function formatFullName(firstName,lastName){
+//     return lastName + " " + firstName
+// }
+//   let fullName = formatFullName("Revathi","Rao")
+//   console.log(fullName)
 
 // Format the firstName and lastName so that the first letter of each 
 // is always capatilized.
 
-//  function capitalFirstLastName(fName, lName){
+ function capitalFirstLastName(fName, lName){
 
-//  let fNamefirstLetterCapital = fName.charAt(0).toUpperCase()+ fName.slice(1)
-//   let lNamefirstLetterCapital = lName.charAt(0).toUpperCase()+ lName.slice(1)
-//   return fNamefirstLetterCapital + " " + lNamefirstLetterCapital
-//  }
+ let fNamefirstLetterCapital = fName.charAt(0).toUpperCase()+ fName.slice(1)
+  let lNamefirstLetterCapital = lName.charAt(0).toUpperCase()+ lName.slice(1)
+  return fNamefirstLetterCapital + " " + lNamefirstLetterCapital
+ }
 
-//  let firstLetterCapital = capitalFirstLastName("revathi","rao")
-//  console.log(firstLetterCapital)
+ let firstLetterCapital = capitalFirstLastName("revathi","rao")
+ console.log(firstLetterCapital)
 
 //  Add a condition that checks if either  the first or last
 //   name is missing. If so, return a string saying “Invalid name input.”
+
 // function missingFirstOrLastName(fName, lName) {
 //   if (fName.trim() === "" || lName.trim() === "") {
 //     return "Invalid name input.";
@@ -41,10 +43,13 @@ function formatFullName(firstName,lastName){
 // Ensure that price, quantity, and taxRate are all valid numbers. If any are invalid, return a string: “Invalid input.”
 
 // function calculateTotalCost( price, quantity, taxRate){
-//  totalCost = (price * quantity) * (1 + taxRate)
+//  let totalCost = (price * quantity) * (1 + taxRate)
 
-//  if(!isNaN(price==number)&& !isNaN(quantity==number) && !isNaN(taxRate==number)){
+//  if(!isNaN(price===number)&& !isNaN(quantity===number) && !isNaN(taxRate===number)){
 //   console.log("Valid number")}
-//  }
-//  else
+ 
+//  else {
+//     console.log("InvalidValid number")
+//   }
+
 // }
