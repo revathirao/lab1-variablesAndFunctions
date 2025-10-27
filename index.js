@@ -71,21 +71,42 @@
 // If the person is 18 or younger, they are not eligible.
 // Return an appropriate string message for each scenario.
 
-function checkEligibility(age, isEmployed) {
-  if (age > 18 && isEmployed) {
-    return"They are eligible"
-  }
-   else if (age > 18 && !isEmployed) {
-    return "They are conditionallt eligible"
-  }
-  else {
-     return "They are  not eligible"
-  }
+// function checkEligibility(age, isEmployed) {
+//   if (age > 18 && isEmployed) {
+//     return"They are eligible"
+//   }
+//    else if (age > 18 && !isEmployed) {
+//     return "They are conditionallt eligible"
+//   }
+//   else {
+//      return "They are  not eligible"
+//   }
+// }
+
+// console.log(checkEligibility(19, true));
+// console.log(checkEligibility(19, false));
+// console.log(checkEligibility(16, true));
+
+// _________________________________________________
+// __________________________________________________
+
+// Task 4: Refactoring for Reusability
+// Refactor the calculateTotalCost function from Task 2 to include an optional discount parameter. 
+// If the discount is provided, the function should subtract the discount from the total cost
+//  before applying tax.
+// If no discount is provided, calculate the total cost as before.
+
+function calculateTotalCostwithDiscount(price, quantity, taxRate, discount){
+discount = 0; // if you intialize it when you do not pass argument for discount  you do not get NaN
+  if(typeof price !=="number"&& typeof quantity !=="number" &&
+    typeof discount !=="number" && typeof taxRate !=="number"){
+      return "Invalid number"
+    } else{
+      let priceAfterhDiscount =  price * quantity - discount 
+      let totalCost = priceAfterhDiscount * (1 + taxRate)
+      return totalCost
+    }  
 }
-
-console.log(checkEligibility(19, true));
-console.log(checkEligibility(19, false));
-console.log(checkEligibility(16, true));
-
-
-
+console.log(calculateTotalCostwithDiscount(90, 2, 0.5, 10));
+console.log(calculateTotalCostwithDiscount(90, 2, 0.5)); //no discount added
+console.log(calculateTotalCostwithDiscount(90, 2, 0.5, 10,0));
