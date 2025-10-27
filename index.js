@@ -12,15 +12,15 @@
 // Format the firstName and lastName so that the first letter of each 
 // is always capatilized.
 
- function capitalFirstLastName(fName, lName){
+//  function capitalFirstLastName(fName, lName){
 
- let fNamefirstLetterCapital = fName.charAt(0).toUpperCase()+ fName.slice(1)
-  let lNamefirstLetterCapital = lName.charAt(0).toUpperCase()+ lName.slice(1)
-  return fNamefirstLetterCapital + " " + lNamefirstLetterCapital
- }
+//  let fNamefirstLetterCapital = fName.charAt(0).toUpperCase()+ fName.slice(1)
+//   let lNamefirstLetterCapital = lName.charAt(0).toUpperCase()+ lName.slice(1)
+//   return fNamefirstLetterCapital + " " + lNamefirstLetterCapital
+//  }
 
- let firstLetterCapital = capitalFirstLastName("revathi","rao")
- console.log(firstLetterCapital)
+//  let firstLetterCapital = capitalFirstLastName("revathi","rao")
+//  console.log(firstLetterCapital)
 
 //  Add a condition that checks if either  the first or last
 //   name is missing. If so, return a string saying “Invalid name input.”
@@ -42,14 +42,17 @@
 // The function should calculate the total cost of items, including tax. Use the formula: totalCost = (price * quantity) * (1 + taxRate).
 // Ensure that price, quantity, and taxRate are all valid numbers. If any are invalid, return a string: “Invalid input.”
 
-// function calculateTotalCost( price, quantity, taxRate){
-//  let totalCost = (price * quantity) * (1 + taxRate)
+function calculateTotalCost(price, quantity, taxRate) {
 
-//  if(!isNaN(price===number)&& !isNaN(quantity===number) && !isNaN(taxRate===number)){
-//   console.log("Valid number")}
- 
-//  else {
-//     console.log("InvalidValid number")
-//   }
+  if (!isNaN(price) && !isNaN(quantity) && !isNaN(taxRate)) {
+    console.log("Valid number")
+    let totalCost = (price * quantity) * (1 + taxRate)
+    return totalCost
 
-// }
+  } else {
+    return "InvalidValid number"
+  }
+}
+console.log(calculateTotalCost(20, 5, 0.07));
+console.log(calculateTotalCost(20, "as", 0.07));
+
